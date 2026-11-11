@@ -13,7 +13,7 @@ const SITE_URL = "https://www.targetdiscounts.com"
 const SITE_NAME = "Target Discounts"
 const TITLE = "The Target Discounts They Don't Advertise"
 const DESCRIPTION =
-  "Discover how shoppers are unlocking hidden discount codes on tech, home goods, and everyday finds. Complete 5+ deals in five simple steps and get your discount delivered straight to your inbox."
+  "Discover how shoppers are unlocking hidden discount codes on Black Friday deals, Christmas decor, and holiday gifts this season. Complete 5+ deals in five simple steps and get your discount delivered straight to your inbox."
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
@@ -26,10 +26,13 @@ export const metadata: Metadata = {
     "Target discounts",
     "Target deals",
     "Target rewards program",
-    "tech and electronics deals",
-    "home essentials deals",
-    "trending finds deals",
-    "Halloween deals",
+    "Target Black Friday deals",
+    "Target Christmas decor",
+    "Christmas decor",
+    "Christmas gifts and toys",
+    "holiday pajamas",
+    "stocking stuffers",
+    "holiday shopping deals",
   ],
   authors: [{ name: SITE_NAME, url: SITE_URL }],
   creator: SITE_NAME,
@@ -61,7 +64,7 @@ export const metadata: Metadata = {
         url: "/og-image.png",
         width: 1024,
         height: 1024,
-        alt: "A tablet, headphones, towels, and a backpack floating on a red background",
+        alt: "A flat-screen TV, Christmas ornaments, a wrapped gift, and a holiday stocking on a red background",
       },
     ],
   },
