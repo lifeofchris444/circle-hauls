@@ -5,7 +5,7 @@ import { useState } from "react"
 // ─────────────────────────────────────────────────────────────
 //  QUICK SETUP — edit these two values
 // ─────────────────────────────────────────────────────────────
-const AFFILIATE_LINK = "https://giftclick.org/?offer_id=1177&aff_id=26188"
+const AFFILIATE_LINK = "https://giftclick.org/?offer_id=1178&aff_id=26188"
 
 const RED = "#CC0000"
 const RED_DEEP = "#7A0000"
@@ -32,14 +32,14 @@ const STEPS = [
   },
   {
     t: "Receive your discount",
-    d: "Delivered straight to your inbox — just in time for Black Friday.",
+    d: "Delivered straight to your inbox — just in time for Cyber Monday.",
     icon: "M8 21h8 M12 17v4 M7 4h10v5a5 5 0 01-10 0V4z M7 6H4v1a4 4 0 004 4 M17 6h3v1a4 4 0 01-4 4",
   },
 ]
 
 const CATEGORIES = [
   {
-    t: "Black Friday TVs & Tech",
+    t: "Cyber Monday TVs & Tech",
     d: "Doorbuster TVs, headphones, tablets, and gaming.",
     icon: "M3.5 4.5h17v11h-17z M8 20h8 M12 15.5V20",
   },
@@ -275,7 +275,7 @@ export default function TargetRewardLander() {
               {"The Target Discounts They Don't Advertise"}
             </h1>
             <p className="mt-6 text-lg md:text-xl text-white/85 max-w-xl mx-auto leading-relaxed text-pretty">
-              Discover how shoppers are unlocking hidden discount codes on Black Friday deals, Christmas decor, and holiday gifts this season.
+              Discover how shoppers are unlocking hidden discount codes on Cyber Monday deals, Christmas decor, and holiday gifts this season.
             </p>
             <div className="mt-9 flex items-center justify-center gap-x-5 gap-y-9 flex-wrap">
               <CTAButton large>Apply Now</CTAButton>
@@ -477,7 +477,7 @@ export default function TargetRewardLander() {
               Ready to Start Saving This Holiday Season?
             </h2>
             <p className="mt-4 text-white/85 text-lg max-w-xl mx-auto leading-relaxed text-pretty">
-              Join thousands of shoppers who have already claimed their discount code. Your Black Friday and Christmas
+              Join thousands of shoppers who have already claimed their discount code. Your Cyber Monday and Christmas
               savings are just a few clicks away.
             </p>
           </div>

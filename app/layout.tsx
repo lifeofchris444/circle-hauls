@@ -13,7 +13,7 @@ const SITE_URL = "https://www.targetdiscounts.com"
 const SITE_NAME = "Target Discounts"
 const TITLE = "The Target Discounts They Don't Advertise"
 const DESCRIPTION =
-  "Discover how shoppers are unlocking hidden discount codes on Black Friday deals, Christmas decor, and holiday gifts this season. Complete 5+ deals in five simple steps and get your discount delivered straight to your inbox."
+  "Discover how shoppers are unlocking hidden discount codes on Cyber Monday deals, Christmas decor, and holiday gifts this season. Complete 5+ deals in five simple steps and get your discount delivered straight to your inbox."
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
@@ -26,7 +26,7 @@ export const metadata: Metadata = {
     "Target discounts",
     "Target deals",
     "Target rewards program",
-    "Target Black Friday deals",
+    "Target Cyber Monday deals",
     "Target Christmas decor",
     "Christmas decor",
     "Christmas gifts and toys",
@@ -74,6 +74,14 @@ export const metadata: Metadata = {
     description: DESCRIPTION,
     images: ["/og-image.png"],
   },
+  icons: {
+    icon: [
+      { url: "/icon-light-32x32.png", media: "(prefers-color-scheme: light)" },
+      { url: "/icon-dark-32x32.png", media: "(prefers-color-scheme: dark)" },
+      { url: "/icon.svg", type: "image/svg+xml" },
+    ],
+    apple: "/apple-icon.png",
+  },
   other: {
     "apple-mobile-web-app-title": SITE_NAME,
   },
@@ -95,7 +103,7 @@ export default function RootLayout({
     <html lang="en" className="bg-white">
       <body className={`${inter.variable} font-sans antialiased`}>
         {children}
-        <Analytics />
+        {process.env.NODE_ENV === "production" && <Analytics />}
       </body>
     </html>
   )
