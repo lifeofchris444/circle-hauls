@@ -5,7 +5,7 @@ import { useState } from "react"
 // ─────────────────────────────────────────────────────────────
 //  QUICK SETUP — edit these two values
 // ─────────────────────────────────────────────────────────────
-const AFFILIATE_LINK = "https://giftclick.org/?offer_id=1178&aff_id=26188"
+const AFFILIATE_LINK = "https://linkthem.net/?offer_id=1178&aff_id=26188"
 
 const RED = "#CC0000"
 const RED_DEEP = "#7A0000"
@@ -32,29 +32,29 @@ const STEPS = [
   },
   {
     t: "Receive your discount",
-    d: "Delivered straight to your inbox — just in time for Cyber Monday.",
+    d: "Delivered straight to your inbox — just in time for Christmas.",
     icon: "M8 21h8 M12 17v4 M7 4h10v5a5 5 0 01-10 0V4z M7 6H4v1a4 4 0 004 4 M17 6h3v1a4 4 0 01-4 4",
   },
 ]
 
 const CATEGORIES = [
   {
-    t: "Cyber Monday TVs & Tech",
+    t: "TVs & Tech",
     d: "Doorbuster TVs, headphones, tablets, and gaming.",
     icon: "M3.5 4.5h17v11h-17z M8 20h8 M12 15.5V20",
   },
   {
-    t: "Christmas Decor",
+    t: "Home Decor",
     d: "Trees, lights, ornaments, and wreaths for every room.",
     icon: "M12 3L6.5 10h3L5.5 16h13l-4-6h3z M12 16v4.5 M9.5 20.5h5",
   },
   {
-    t: "Christmas Gifts & Toys",
+    t: "Gifts & Toys",
     d: "Top toys, gift sets, and presents for everyone on your list.",
     icon: "M3 10h18v9a2 2 0 01-2 2H5a2 2 0 01-2-2v-9z M12 10v11 M3 14h18 M12 10c-2.5 0-4-1.2-4-2.8C8 5.5 10 5 12 7c2-2 4-1.5 4 .2 0 1.6-1.5 2.8-4 2.8z",
   },
   {
-    t: "Holiday Pajamas & Stocking Stuffers",
+    t: "Pajamas & Stocking Stuffers",
     d: "Matching family PJs, cozy sweaters, treats, and small gifts.",
     icon: "M8 3h7.5v9.2l-2.8 5.3a3.6 3.6 0 01-6.4-3.3L8 11.2z M8 6.6h7.5",
   },
@@ -275,7 +275,7 @@ export default function TargetRewardLander() {
               {"The Target Discounts They Don't Advertise"}
             </h1>
             <p className="mt-6 text-lg md:text-xl text-white/85 max-w-xl mx-auto leading-relaxed text-pretty">
-              Discover how shoppers are unlocking hidden discount codes on Cyber Monday deals, Christmas decor, and holiday gifts this season.
+              Discover how shoppers are unlocking hidden discount codes on TVs, tech, home decor, and Christmas gifts this season.
             </p>
             <div className="mt-9 flex items-center justify-center gap-x-5 gap-y-9 flex-wrap">
               <CTAButton large>Apply Now</CTAButton>
@@ -477,7 +477,7 @@ export default function TargetRewardLander() {
               Ready to Start Saving This Holiday Season?
             </h2>
             <p className="mt-4 text-white/85 text-lg max-w-xl mx-auto leading-relaxed text-pretty">
-              Join thousands of shoppers who have already claimed their discount code. Your Cyber Monday and Christmas
+              Join thousands of shoppers who have already claimed their discount code. Your holiday
               savings are just a few clicks away.
             </p>
           </div>
