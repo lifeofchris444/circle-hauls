@@ -338,13 +338,8 @@ export default function TargetRewardLander() {
             <CTAButton dark large>
               Claim My Gift Card
             </CTAButton>
-            <p className="flex max-w-sm items-start justify-center gap-0 text-pretty text-[10px] font-medium leading-snug" style={{ color: MUTED }}>
-              <svg aria-hidden="true" viewBox="3 3 18 18" className="mt-px mr-1 h-3.5 w-3.5 shrink-0" fill="none" stroke={RED} strokeWidth="2">
-                <circle cx="12" cy="12" r="8" />
-                <circle cx="12" cy="12" r="4" />
-                <circle cx="12" cy="12" r="1" fill={RED} stroke="none" />
-              </svg>
-              <span>Complete 4-5 deals fully to unlock your $750 gift card. Ensure every task is completed until the very end.</span>
+            <p className="max-w-sm text-pretty text-[10px] font-medium leading-snug" style={{ color: MUTED }}>
+              Complete 4-5 deals fully to unlock your $750 gift card. Ensure every task is completed until the very end.
             </p>
             <div className="flex flex-col items-center gap-2">
               <div className="flex -space-x-2">
