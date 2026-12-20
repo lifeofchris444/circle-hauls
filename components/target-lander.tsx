@@ -11,11 +11,13 @@ const RED = "#CC0000"
 const RED_DEEP = "#7A0000"
 const RED_BRIGHT = "#E31212"
 const INK = "#111213"
+const SLATE = "#1e293b"
+const MUTED = "#475569"
 const EVERGREEN = "#1E5B3E"
 
 const STEPS = [
   {
-    t: "Click apply now",
+    t: "Click claim my gift card",
     d: "Start your application — it takes seconds.",
     icon: "M9 9l10.5 3.5-4.5 2-2 4.5L9 9z M4 4l1.5 1.5 M4 9h2 M9 4v2",
   },
@@ -26,12 +28,12 @@ const STEPS = [
     icon: "M5 6a2 2 0 012-2h10a2 2 0 012 2v13a2 2 0 01-2 2H7a2 2 0 01-2-2V6z M9 10h6 M9 14h6",
   },
   {
-    t: "Complete 5+ deals",
+    t: "Complete 4-5 deals",
     d: "Simple tasks like app downloads & trials.",
     icon: "M3 10h18v9a2 2 0 01-2 2H5a2 2 0 01-2-2v-9z M12 10v11 M3 14h18 M12 10c-2.5 0-4-1.2-4-2.8C8 5.5 10 5 12 7c2-2 4-1.5 4 .2 0 1.6-1.5 2.8-4 2.8z",
   },
   {
-    t: "Receive your discount",
+    t: "Receive your $750 gift card",
     d: "Delivered straight to your inbox — just in time for Christmas.",
     icon: "M8 21h8 M12 17v4 M7 4h10v5a5 5 0 01-10 0V4z M7 6H4v1a4 4 0 004 4 M17 6h3v1a4 4 0 01-4 4",
   },
@@ -39,24 +41,24 @@ const STEPS = [
 
 const CATEGORIES = [
   {
-    t: "TVs & Tech",
-    d: "Doorbuster TVs, headphones, tablets, and gaming.",
-    icon: "M3.5 4.5h17v11h-17z M8 20h8 M12 15.5V20",
+    t: "Tech & Smart Devices",
+    d: "Phones, tablets, game consoles, headphones, gadgets, and smart home tech.",
+    icon: "M8 3h8a2 2 0 012 2v14a2 2 0 01-2 2H8a2 2 0 01-2-2V5a2 2 0 012-2z M11 18h2",
   },
   {
-    t: "Home Decor",
-    d: "Trees, lights, ornaments, and wreaths for every room.",
-    icon: "M12 3L6.5 10h3L5.5 16h13l-4-6h3z M12 16v4.5 M9.5 20.5h5",
+    t: "Home & Living Essentials",
+    d: "Modern decor, cozy furniture, kitchenware, and everyday upgrades.",
+    icon: "M4 11.5 12 4l8 7.5 M6.5 10.5V20h11V10.5",
   },
   {
-    t: "Gifts & Toys",
-    d: "Top toys, gift sets, and presents for everyone on your list.",
-    icon: "M3 10h18v9a2 2 0 01-2 2H5a2 2 0 01-2-2v-9z M12 10v11 M3 14h18 M12 10c-2.5 0-4-1.2-4-2.8C8 5.5 10 5 12 7c2-2 4-1.5 4 .2 0 1.6-1.5 2.8-4 2.8z",
+    t: "Trending & Viral Picks",
+    d: "Viral social favorites, seasonal items, and popular new arrivals.",
+    icon: "M3 17l6-6 4 4 8-8 M15 7h6v6",
   },
   {
-    t: "Pajamas & Stocking Stuffers",
-    d: "Matching family PJs, cozy sweaters, treats, and small gifts.",
-    icon: "M8 3h7.5v9.2l-2.8 5.3a3.6 3.6 0 01-6.4-3.3L8 11.2z M8 6.6h7.5",
+    t: "Toys & Games",
+    d: "Toys, games, puzzles, and playtime favorites for every age.",
+    icon: "M4 10h16v10H4z M12 10v10 M4 14h16 M12 10c-2 0-3.2-1-3.2-2.2 0-1.2 1.2-1.6 3.2.2 2-1.8 3.2-1.4 3.2-.2 0 1.2-1.2 2.2-3.2 2.2z",
   },
 ]
 
@@ -66,19 +68,27 @@ const FAQS = [
     a: "Simple tasks like app downloads, surveys, or trial subscriptions. Each deal is straightforward and designed to be completed quickly.",
   },
   {
-    q: "How many do I need?",
-    a: "Complete 5+ deals to receive your reward. The more deals you complete, the faster you can receive your discount code.",
+    q: "How many deals do I need to complete?",
+    a: "Complete 4-5 deals to receive your $750 gift card. The more deals you complete, the faster you can receive your gift card.",
   },
   {
     q: "How long do they take?",
     a: "Typically 10-20 minutes per deal. Most users complete all required deals within a few hours spread across a day or two.",
   },
+  {
+    q: "When will I receive my gift card?",
+    a: "Once all required deals are verified as complete, your gift card will be delivered to you via email.",
+  },
+  {
+    q: "Where can I use my Target gift card?",
+    a: "You can use your Target gift card at Target stores or online at Target.com.",
+  },
 ]
 
 const AVATARS = [
-  { src: "/avatars/target-shopper-1.webp", alt: "Smiling woman with brown hair in a cream knit sweater" },
-  { src: "/avatars/target-shopper-2.webp", alt: "Man with a trimmed beard in a navy henley" },
-  { src: "/avatars/target-shopper-3.webp", alt: "Smiling woman with curly hair in a denim jacket" },
+  { src: "/avatars/target-shopper-1.jpg", alt: "Young woman with long wavy brown hair in a black top", position: "center 18%" },
+  { src: "/avatars/target-shopper-2.jpg", alt: "Smiling young woman with long brown hair and sunglasses on her head", position: "center 28%" },
+  { src: "/avatars/target-shopper-3.jpg", alt: "Young woman with long dark hair in an olive jacket", position: "center 16%" },
 ]
 
 function Icon({ d, className = "w-6 h-6", color = RED }: { d: string; className?: string; color?: string }) {
@@ -114,10 +124,10 @@ function CTAButton({
       href={AFFILIATE_LINK}
       target="_blank"
       rel="noopener noreferrer"
-      className={`cta-btn group inline-flex items-center gap-2 rounded-full font-semibold ${
+      className={`cta-btn group inline-flex items-center gap-2 rounded-full font-black ${
         large ? "px-9 py-4 text-lg" : "px-7 py-3.5 text-base"
       }`}
-      style={dark ? { backgroundColor: RED, color: "#FFFFFF" } : { backgroundColor: "#FFFFFF", color: INK }}
+      style={{ backgroundColor: RED, color: "#FFFFFF", border: `2px solid ${RED}` }}
     >
       {children}
       <svg
@@ -144,7 +154,7 @@ function TimelineRow({ step, index }: { step: (typeof STEPS)[number]; index: num
   const leftSide = index % 2 === 0
 
   return (
-    <div className="relative grid grid-cols-[3rem_1fr] md:grid-cols-[1fr_3.5rem_1fr] gap-x-4 md:gap-x-8 items-center pb-6 md:pb-8 last:pb-0">
+    <div className="relative grid grid-cols-[2.25rem_1fr] md:grid-cols-[1fr_2.75rem_1fr] gap-x-2.5 md:gap-x-6 items-center pb-2 md:pb-2.5 last:pb-0">
       {/* ghost step number — fills the side opposite the card */}
       <div
         className={`hidden md:flex items-center ${leftSide ? "md:order-3 justify-start" : "md:order-1 justify-end"}`}
@@ -157,27 +167,29 @@ function TimelineRow({ step, index }: { step: (typeof STEPS)[number]; index: num
 
       {/* node */}
       <div className="order-1 md:order-2 flex justify-center self-start md:self-center pt-1 md:pt-0">
-        <div className="t-node w-10 h-10 rounded-full flex items-center justify-center font-bold text-sm z-10">
+          <div className="t-node w-8 h-8 rounded-full flex items-center justify-center font-black text-xs z-10">
           {index + 1}
         </div>
       </div>
 
       {/* card */}
       <div
-        className={`t-card order-2 rounded-2xl p-5 bg-white border border-gray-200 shadow-sm ${
+        className={`t-card order-2 rounded-xl p-3 bg-white border border-gray-200 shadow-sm ${
           leftSide ? "md:order-1" : "md:order-3"
         }`}
       >
-        <div className={`flex items-start gap-4 ${leftSide ? "md:flex-row-reverse md:text-right" : ""}`}>
+        <div className={`flex items-start gap-2.5 ${leftSide ? "md:flex-row-reverse md:text-right" : ""}`}>
           <div
-            className="w-11 h-11 shrink-0 rounded-xl flex items-center justify-center"
+            className="w-8 h-8 shrink-0 rounded-lg flex items-center justify-center"
             style={{ backgroundColor: "#FDE8E8" }}
           >
-            <Icon d={step.icon} color={RED} className="w-6 h-6" />
+            <Icon d={step.icon} color={RED} className="w-4 h-4" />
           </div>
           <div className="flex-1">
-            <h3 className="font-bold text-lg leading-snug">{step.t}</h3>
-            <p className="mt-1 text-gray-500 leading-relaxed text-sm">{step.d}</p>
+                <h3 className="font-black text-[15px] leading-tight">{step.t}</h3>
+                <p className="mt-0.5 font-medium text-sm leading-snug" style={{ color: MUTED }}>
+                  {step.d}
+                </p>
           </div>
         </div>
       </div>
@@ -201,7 +213,7 @@ export default function TargetRewardLander() {
           50% { transform: translate(30px, -30px) scale(1.15); }
         }
 
-        .drifter { position: absolute; opacity: .18; animation: drift 9s ease-in-out infinite; }
+        .drifter { position: absolute; opacity: .72; animation: drift 9s ease-in-out infinite; }
         @keyframes drift {
           0%, 100% { transform: translateY(0) rotate(0deg); }
           50% { transform: translateY(-22px) rotate(8deg); }
@@ -218,7 +230,7 @@ export default function TargetRewardLander() {
         .icon-bob { animation: iconBob 4.5s ease-in-out infinite; }
         @keyframes iconBob { 0%, 100% { transform: translateY(0) rotate(0deg); } 50% { transform: translateY(-5px) rotate(-5deg); } }
 
-        .cat-spark { position: absolute; top: 16px; right: 18px; color: #1E5B3E; animation: sparkTwinkle 3.4s ease-in-out infinite; }
+        .cat-spark { position: absolute; top: 10px; right: 10px; color: #CC0000; animation: sparkTwinkle 3.4s ease-in-out infinite; }
         @keyframes sparkTwinkle { 0%, 100% { transform: scale(.75) rotate(0deg); opacity: .15; } 50% { transform: scale(1.2) rotate(25deg); opacity: .45; } }
 
         .faq-body { display: grid; grid-template-rows: 0fr; transition: grid-template-rows .35s cubic-bezier(.16,1,.3,1); }
@@ -229,12 +241,12 @@ export default function TargetRewardLander() {
         @keyframes pulseDot { 0%,100% { box-shadow: 0 0 0 0 rgba(74,222,128,.6); } 50% { box-shadow: 0 0 0 7px rgba(74,222,128,0); } }
 
         /* Timeline nodes are filled on load so no step can render "unlit" */
-        .t-node { background-color: #CC0000; border: 2px solid #CC0000; color: #fff; box-shadow: 0 8px 22px rgba(204,0,0,.35); }
+        .t-node { background-color: #FFFFFF; border: 2px solid #111213; color: #111213; box-shadow: none; }
         .t-card { transition: transform .25s cubic-bezier(.16,1,.3,1), border-color .25s ease, box-shadow .25s ease; }
         .t-card:hover { transform: translateY(-6px); border-color: rgba(204,0,0,.35); box-shadow: 0 18px 44px rgba(204,0,0,.12); }
         .t-line-progress { background: linear-gradient(180deg, #E31212, #CC0000); }
 
-        .spark { position: absolute; bottom: -12px; border-radius: 9999px; background: rgba(255,255,255,.75); animation: sparkRise linear infinite; }
+        .spark { position: absolute; bottom: -12px; border-radius: 9999px; background: #CC0000; animation: sparkRise linear infinite; }
         @keyframes sparkRise {
           0% { transform: translateY(0) scale(1); opacity: 0; }
           12% { opacity: .8; }
@@ -249,132 +261,214 @@ export default function TargetRewardLander() {
       {/* ── HERO ────────────────────────────────────────── */}
       <section
         className="relative overflow-hidden"
-        style={{ background: `linear-gradient(170deg, ${RED_BRIGHT} 0%, ${RED} 45%, ${RED_DEEP} 100%)` }}
+        style={{ backgroundColor: "#FFFFFF" }}
       >
-        {/* ambient glow orbs */}
-        <div className="orb w-96 h-96 -top-24 -left-24" style={{ backgroundColor: "#FF6D6D" }} />
-        <div className="orb w-80 h-80 top-1/3 -right-20" style={{ backgroundColor: EVERGREEN, animationDelay: "-6s" }} />
-        {/* drifting icons */}
-        <div className="drifter left-[8%] top-[30%]">
-          <Icon d="M12 3L6.5 10h3L5.5 16h13l-4-6h3z M12 16v4.5 M9.5 20.5h5" color="#fff" className="w-8 h-8" />
-        </div>
-        <div className="drifter right-[10%] top-[18%]" style={{ animationDelay: "-3s" }}>
-          <Icon d="M12 3v18 M4.2 7.5l15.6 9 M4.2 16.5l15.6-9 M9.5 4.5L12 6l2.5-1.5 M9.5 19.5L12 18l2.5 1.5" color="#fff" className="w-9 h-9" />
-        </div>
-        <div className="drifter left-[16%] bottom-[12%]" style={{ animationDelay: "-5s" }}>
-          <Icon d="M3 10h18v9a2 2 0 01-2 2H5a2 2 0 01-2-2v-9z M12 10v11 M3 14h18 M12 10c-2.5 0-4-1.2-4-2.8C8 5.5 10 5 12 7c2-2 4-1.5 4 .2 0 1.6-1.5 2.8-4 2.8z" color="#fff" className="w-8 h-8" />
-        </div>
-
-        <div className="relative mx-auto max-w-3xl px-6 pt-12 pb-20 md:pt-20 md:pb-24 text-center">
-          <div className="text-white">
-            <span className="inline-flex items-center gap-2 rounded-full bg-white/15 backdrop-blur px-4 py-1.5 text-sm font-medium">
-              <span className="w-2 h-2 rounded-full bg-green-400 pulse-dot" />
-              Applications Open
+        <div className="relative mx-auto max-w-3xl px-6 pt-5 pb-1 md:pt-8 md:pb-2 text-center">
+          <div style={{ color: INK }}>
+            <span className="inline-flex max-w-full items-center gap-2.5">
+              <span
+                className="relative grid h-8 w-8 shrink-0 place-items-center rounded-full"
+                style={{ backgroundColor: RED, boxShadow: "0 0 12px 3px rgba(204,0,0,0.32)" }}
+                aria-hidden="true"
+              >
+                <span className="h-[18px] w-[18px] rounded-full bg-white" />
+                <span className="absolute h-2 w-2 rounded-full" style={{ backgroundColor: RED }} />
+              </span>
+              <span className="text-xs font-black tracking-[0.14em]" style={{ color: RED }}>
+                EXCLUSIVE GIFT CARD
+              </span>
             </span>
-            <h1 className="mt-6 font-black tracking-tight leading-[1.03] text-[1.86rem] min-[344px]:text-[2.06rem] min-[376px]:text-[2.27rem] min-[408px]:text-[2.47rem] min-[440px]:text-[2.67rem] min-[472px]:text-[2.87rem] min-[504px]:text-[3.07rem] min-[536px]:text-[3.28rem] min-[568px]:text-[3.48rem] min-[600px]:text-[3.68rem] min-[632px]:text-[3.88rem] min-[664px]:text-[4.08rem] min-[696px]:text-[4.29rem] min-[728px]:text-[4.55rem] text-balance">
-              {"The Target Discounts They Don't Advertise"}
+            <img
+              src="/images/target-gift-card.png"
+              alt="Target $750 gift card with a red ribbon"
+              width={232}
+              height={146}
+              className="mx-auto mt-2 aspect-[86/54] w-[232px] max-w-[82%] rounded-lg object-cover object-center drop-shadow-md"
+            />
+            <h1 className="mt-2">
+              <svg
+                viewBox="0 0 360 62"
+                role="img"
+                aria-label="Follow the steps below to receive your $750 gift card"
+                className="mx-auto block h-auto w-full max-w-[360px]"
+              >
+                <text
+                  x="50%"
+                  y="24"
+                  textAnchor="middle"
+                  fill={INK}
+                  style={{ fontFamily: "Inter, sans-serif", fontSize: 21, fontWeight: 900 }}
+                >
+                  Follow the steps below
+                </text>
+                <text
+                  x="50%"
+                  y="54"
+                  textAnchor="middle"
+                  fill={INK}
+                  style={{ fontFamily: "Inter, sans-serif", fontSize: 21, fontWeight: 900 }}
+                >
+                  to receive your $750 gift card
+                </text>
+              </svg>
             </h1>
-            <p className="mt-6 text-lg md:text-xl text-white/85 max-w-xl mx-auto leading-relaxed text-pretty">
-              Discover how shoppers are unlocking hidden discount codes on TVs, tech, home decor, and Christmas gifts this season.
+            <p className="mt-2 text-[13.5px] font-medium text-slate-500 leading-[1.48] text-center max-w-[350px] mx-auto">
+              Complete each step to qualify. Verification is required before your $750 gift card is issued.
             </p>
-            <div className="mt-9 flex items-center justify-center gap-x-5 gap-y-9 flex-wrap">
-              <CTAButton large>Apply Now</CTAButton>
-              <div className="flex items-center gap-3">
-                <div className="flex -space-x-2">
-                  {AVATARS.map((a) => (
-                    <span
-                      key={a.src}
-                      className="block w-9 h-9 rounded-full border-2 border-white/60 overflow-hidden"
-                      style={{ backgroundColor: RED_BRIGHT }}
-                    >
-                      <img
-                        src={a.src}
-                        alt={a.alt}
-                        width={36}
-                        height={36}
-                        className="block w-full h-full object-cover text-transparent"
-                      />
-                    </span>
-                  ))}
-                </div>
-                <span className="text-white/80 text-sm leading-tight max-w-[200px] text-left">
-                  Join 12,000+ shoppers who&apos;ve already claimed their discounts
-                </span>
-              </div>
-            </div>
           </div>
         </div>
       </section>
 
       {/* ── FIVE STEPS — THE PATH TO YOUR GIFT CARD ─────── */}
       <section className="relative overflow-hidden bg-white">
-        <div className="relative mx-auto max-w-5xl px-6 py-16 md:py-20">
-          <div className="text-center">
-            <div className="text-sm font-semibold tracking-widest uppercase" style={{ color: RED }}>
-              How it works
-            </div>
-            <h2 className="mt-3 font-black tracking-tight text-3xl md:text-5xl text-balance">
-                Five Simple Steps to Claiming Your Discounts
-            </h2>
-          </div>
-
+        <div className="relative mx-auto max-w-5xl px-6 pt-1">
           {/* Timeline */}
-          <div className="relative mt-10">
+          <div className="relative mt-2">
             {/* base line */}
-            <div className="absolute left-6 md:left-1/2 md:-translate-x-1/2 top-0 bottom-0 w-[3px] rounded-full bg-gray-200" />
+            <div className="absolute left-[calc(1.125rem-1.5px)] md:left-1/2 md:-translate-x-1/2 top-0 bottom-0 w-[3px] rounded-full bg-gray-200" />
             {/* progress line — full height on load */}
-            <div className="t-line-progress absolute left-6 md:left-1/2 md:-translate-x-1/2 top-0 bottom-0 w-[3px] rounded-full" />
+            <div className="t-line-progress absolute left-[calc(1.125rem-1.5px)] md:left-1/2 md:-translate-x-1/2 top-0 bottom-0 w-[3px] rounded-full" />
 
             {STEPS.map((step, i) => (
               <TimelineRow key={step.t} step={step} index={i} />
             ))}
           </div>
 
-          <div className="mt-10 text-center">
+          <div className="mt-3 flex flex-col items-center gap-3 text-center">
             <CTAButton dark large>
-              Apply Now
+              Claim My Gift Card
             </CTAButton>
+            <p className="flex max-w-sm items-start justify-center gap-0 text-pretty text-[10px] font-medium leading-snug" style={{ color: MUTED }}>
+              <svg aria-hidden="true" viewBox="3 3 18 18" className="mt-px mr-1 h-3.5 w-3.5 shrink-0" fill="none" stroke={RED} strokeWidth="2">
+                <circle cx="12" cy="12" r="8" />
+                <circle cx="12" cy="12" r="4" />
+                <circle cx="12" cy="12" r="1" fill={RED} stroke="none" />
+              </svg>
+              <span>Complete 4-5 deals fully to unlock your $750 gift card. Ensure every task is completed until the very end.</span>
+            </p>
+            <div className="flex flex-col items-center gap-2">
+              <div className="flex -space-x-2">
+                {AVATARS.map((a) => (
+                  <span
+                    key={a.src}
+                    className="block h-9 w-9 overflow-hidden rounded-full ring-2 ring-white"
+                  >
+                    <img
+                      src={a.src}
+                      alt={a.alt}
+                      width={36}
+                      height={36}
+                      className="block h-full w-full object-cover text-transparent"
+                      style={{ objectPosition: a.position }}
+                    />
+                  </span>
+                ))}
+              </div>
+              <p className="max-w-[16rem] text-pretty text-[10px] font-medium leading-snug" style={{ color: MUTED }}>
+                Join 12,000+ shoppers who&apos;ve already claimed their $750 gift card
+              </p>
+            </div>
           </div>
         </div>
+        <section
+          aria-label="Offer assurances"
+          className="mt-2 border-y"
+          style={{
+            borderColor: "#F3D0D0",
+            background: "linear-gradient(90deg, #ffffff 0%, #FDECEC 18%, #FDECEC 82%, #ffffff 100%)",
+          }}
+        >
+          <ul className="mx-auto flex max-w-lg items-center justify-center gap-3 px-4 py-2.5 sm:gap-8">
+            {[
+              {
+                label: "Verified",
+                icon: "M12 3.2l6.2 2.2v5.4c0 4.2-2.6 7.2-6.2 8.8-3.6-1.6-6.2-4.6-6.2-8.8V5.4z M9.2 11.4l1.8 1.8 3.8-3.8",
+              },
+              {
+                label: "Secure",
+                icon: "M8 10.5V8.2a4 4 0 018 0v2.3 M7 10.5h10v8.2H7z",
+              },
+              {
+                label: "Eligibility applies",
+                icon: "M12 4.2l1.5 1.1 1.8-.2.7 1.7 1.6.9-.2 1.8 1.1 1.5-1.1 1.5.2 1.8-1.6.9-.7 1.7-1.8-.2L12 19.8l-1.5-1.1-1.8.2-.7-1.7-1.6-.9.2-1.8L5.5 12l1.1-1.5-.2-1.8 1.6-.9.7-1.7 1.8.2z M9.4 12.1l1.7 1.7 3.5-3.6",
+              },
+            ].map((item) => (
+              <li key={item.label} className="inline-flex items-center gap-1.5 whitespace-nowrap">
+                <svg viewBox="0 0 24 24" className="h-4 w-4 shrink-0" fill="none" stroke={RED} strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+                  <path d={item.icon} />
+                </svg>
+                <span className="text-xs font-semibold" style={{ color: RED }}>
+                  {item.label}
+                </span>
+              </li>
+            ))}
+          </ul>
+        </section>
       </section>
 
       {/* ── WHAT YOUR GIFT CARD COVERS ─────────��────────── */}
-      <section style={{ backgroundColor: "#F7F7F8" }}>
-        <div className="mx-auto max-w-6xl px-6 py-16 md:py-20 text-center">
+      <section style={{ backgroundColor: "#FFFFFF" }}>
+        <div className="mx-auto max-w-6xl px-6 py-5 md:py-8 text-center">
           <div>
-            <div className="text-sm font-semibold tracking-widest uppercase" style={{ color: EVERGREEN }}>
+            <div className="text-sm font-black uppercase tracking-[1.5px]" style={{ color: RED }}>
               Holiday savings
             </div>
-            <h2 className="mt-3 font-black tracking-tight text-3xl md:text-5xl text-balance">
-              What You Can Do With Your Discount This Holiday Season
+            <h2 className="mt-1.5">
+              <svg
+                viewBox="0 0 360 62"
+                role="img"
+                aria-label="What You Can Do With Your $750 Gift Card This Holiday Season"
+                className="mx-auto block h-auto w-full max-w-[360px]"
+              >
+                <text
+                  x="50%"
+                  y="24"
+                  textAnchor="middle"
+                  fill={INK}
+                  style={{ fontFamily: "Inter, sans-serif", fontSize: 21, fontWeight: 900 }}
+                >
+                  What You Can Do With Your $750
+                </text>
+                <text
+                  x="50%"
+                  y="54"
+                  textAnchor="middle"
+                  fill={INK}
+                  style={{ fontFamily: "Inter, sans-serif", fontSize: 21, fontWeight: 900 }}
+                >
+                  Gift Card This Holiday Season
+                </text>
+              </svg>
             </h2>
           </div>
 
-          <div className="mt-12 grid sm:grid-cols-2 gap-5 text-left">
+          <div className="mt-3 grid sm:grid-cols-2 gap-2 text-left">
             {CATEGORIES.map((c, i) => (
               <div
                 key={c.t}
-                className="cat-card relative overflow-hidden rounded-3xl bg-white border border-gray-100 shadow-sm p-7 flex items-start gap-5"
+                className="cat-card relative overflow-hidden rounded-xl bg-white border border-gray-100 shadow-sm p-3 flex items-start gap-2.5"
               >
                 {/* rolling light sweep */}
                 <div className="card-shine" style={{ animationDelay: `${i * 1.8}s` }} aria-hidden="true" />
                 {/* twinkling corner sparkle */}
                 <span className="cat-spark" style={{ animationDelay: `${i * 0.8}s` }} aria-hidden="true">
-                  <svg viewBox="0 0 24 24" className="w-5 h-5" fill="currentColor">
+                  <svg viewBox="0 0 24 24" className="w-3.5 h-3.5" fill="currentColor">
                     <path d="M12 3l1.8 4.2L18 9l-4.2 1.8L12 15l-1.8-4.2L6 9l4.2-1.8z" />
                   </svg>
                 </span>
                 <div
-                  className="cat-icon w-14 h-14 shrink-0 rounded-2xl flex items-center justify-center"
+                  className="cat-icon w-9 h-9 shrink-0 rounded-lg flex items-center justify-center"
                   style={{ backgroundColor: "#FDE8E8" }}
                 >
                   <div className="icon-bob" style={{ animationDelay: `${i * 0.6}s` }}>
-                    <Icon d={c.icon} className="w-7 h-7" />
+                    <Icon d={c.icon} className="w-4 h-4" />
                   </div>
                 </div>
-                <div className="relative">
-                  <h3 className="font-bold text-xl sm:text-2xl">{c.t}</h3>
-                  <p className="mt-2 text-gray-600 leading-relaxed">{c.d}</p>
+                <div className="relative pr-4">
+                  <h3 className="font-black text-[15px] leading-tight">{c.t}</h3>
+                  <p className="mt-0.5 font-medium text-sm leading-snug" style={{ color: MUTED }}>
+                    {c.d}
+                  </p>
                 </div>
               </div>
             ))}
@@ -384,29 +478,55 @@ export default function TargetRewardLander() {
 
       {/* ── FAQ ─────────────────────────────────────────── */}
       <section className="bg-white">
-        <div className="mx-auto max-w-3xl px-6 py-16 md:py-20 text-center">
+        <div className="mx-auto max-w-3xl px-6 py-5 md:py-8 text-center">
           <div>
-            <div className="text-sm font-semibold tracking-widest uppercase" style={{ color: RED }}>
+            <div className="text-sm font-black uppercase tracking-[1.5px]" style={{ color: RED }}>
               Questions &amp; answers
             </div>
-            <h2 className="mt-3 font-black tracking-tight text-3xl md:text-5xl text-balance">
-              Frequently Asked Questions
+            <h2 className="mt-1.5">
+              <svg
+                viewBox="0 0 360 62"
+                role="img"
+                aria-label="Frequently Asked Questions"
+                className="mx-auto block h-auto w-full max-w-[360px]"
+              >
+                <text
+                  x="50%"
+                  y="24"
+                  textAnchor="middle"
+                  fill={INK}
+                  style={{ fontFamily: "Inter, sans-serif", fontSize: 21, fontWeight: 900 }}
+                >
+                  Frequently Asked
+                </text>
+                <text
+                  x="50%"
+                  y="54"
+                  textAnchor="middle"
+                  fill={INK}
+                  style={{ fontFamily: "Inter, sans-serif", fontSize: 21, fontWeight: 900 }}
+                >
+                  Questions
+                </text>
+              </svg>
             </h2>
           </div>
 
-          <div className="mt-10 flex flex-col gap-4 text-left">
+          <div className="mt-3 flex flex-col gap-2 text-left">
             {FAQS.map((f, i) => (
-              <div key={f.q} className="rounded-2xl bg-white border border-gray-200 shadow-sm">
+              <div key={f.q} className="rounded-xl bg-white border border-gray-200 shadow-sm">
                 <button
                   type="button"
                   onClick={() => setOpenFaq(openFaq === i ? -1 : i)}
-                  className="w-full flex items-center justify-between gap-4 p-5 text-left"
+                  className="w-full flex items-center justify-between gap-3 px-3 py-3 text-left"
                   aria-expanded={openFaq === i}
                 >
-                  <span className="font-bold text-lg">{f.q}</span>
+                  <span className="font-black text-[15px] leading-tight" style={{ color: INK }}>
+                    {f.q}
+                  </span>
                   <span
-                    className="w-9 h-9 rounded-full flex items-center justify-center shrink-0 transition-colors duration-200"
-                    style={{ backgroundColor: openFaq === i ? RED : "#F2F3F5" }}
+                    className="w-7 h-7 rounded-full flex items-center justify-center shrink-0 transition-colors duration-200"
+                    style={{ backgroundColor: "#FFFFFF", border: "1px solid #111213" }}
                   >
                     <svg
                       viewBox="0 0 20 20"
@@ -416,7 +536,7 @@ export default function TargetRewardLander() {
                     >
                       <path
                         d="M5 8l5 5 5-5"
-                        stroke={openFaq === i ? "#fff" : INK}
+                        stroke={INK}
                         strokeWidth="2"
                         strokeLinecap="round"
                         strokeLinejoin="round"
@@ -426,7 +546,9 @@ export default function TargetRewardLander() {
                 </button>
                 <div className={`faq-body ${openFaq === i ? "open" : ""}`}>
                   <div className="faq-inner">
-                    <p className="px-5 pb-5 text-gray-600 leading-relaxed">{f.a}</p>
+                    <p className="px-3 pb-3 font-medium text-sm leading-snug" style={{ color: MUTED }}>
+                      {f.a}
+                    </p>
                   </div>
                 </div>
               </div>
@@ -435,56 +557,10 @@ export default function TargetRewardLander() {
         </div>
       </section>
 
-      {/* ── FINALE — YOUR CARD IS WAITING ───────────────── */}
-      <section
-        className="relative overflow-hidden"
-        style={{ background: `linear-gradient(170deg, ${RED_BRIGHT} 0%, ${RED} 50%, ${RED_DEEP} 100%)` }}
-      >
-        {/* rising sparkles */}
-        {[
-          { l: "6%", s: 5, d: 7, delay: 0 },
-          { l: "16%", s: 4, d: 9, delay: 2.2 },
-          { l: "28%", s: 6, d: 8, delay: 1.1 },
-          { l: "42%", s: 4, d: 10, delay: 3.4 },
-          { l: "58%", s: 5, d: 7.5, delay: 0.6 },
-          { l: "70%", s: 4, d: 9.5, delay: 2.8 },
-          { l: "82%", s: 6, d: 8.5, delay: 1.8 },
-          { l: "92%", s: 4, d: 7, delay: 4 },
-        ].map((sp, i) => (
-          <span
-            key={i}
-            className="spark"
-            style={{
-              left: sp.l,
-              width: sp.s,
-              height: sp.s,
-              animationDuration: `${sp.d}s`,
-              animationDelay: `${sp.delay}s`,
-            }}
-            aria-hidden="true"
-          />
-        ))}
-        <div className="orb w-96 h-96 -top-24 -left-24" style={{ backgroundColor: "#FF8A8A", opacity: 0.35 }} />
-        <div className="orb w-80 h-80 -bottom-24 -right-16" style={{ backgroundColor: EVERGREEN, animationDelay: "-5s" }} />
-
-        <div className="relative mx-auto max-w-4xl px-6 py-20 md:py-28 text-center text-white">
-          <div>
-            <span className="inline-flex items-center gap-2 rounded-full bg-white/15 backdrop-blur px-4 py-1.5 text-sm font-medium">
-              <span className="w-2 h-2 rounded-full bg-green-400 pulse-dot" />
-              Applications Open
-            </span>
-            <h2 className="mt-6 font-black tracking-tight text-3xl sm:text-4xl md:text-6xl leading-[1.05] text-balance">
-              Ready to Start Saving This Holiday Season?
-            </h2>
-            <p className="mt-4 text-white/85 text-lg max-w-xl mx-auto leading-relaxed text-pretty">
-              Join thousands of shoppers who have already claimed their discount code. Your holiday
-              savings are just a few clicks away.
-            </p>
-          </div>
-
-          <div className="mt-12">
-            <CTAButton large>Apply Now</CTAButton>
-          </div>
+      {/* ── FINALE — APPLY ──────────────────────────────── */}
+      <section className="bg-white">
+        <div className="mx-auto max-w-4xl px-6 pt-1 pb-5 text-center md:pb-6">
+          <CTAButton large>Claim My Gift Card</CTAButton>
         </div>
       </section>
     </div>

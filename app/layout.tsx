@@ -10,10 +10,10 @@ const inter = Inter({
 })
 
 const SITE_URL = "https://www.targetdiscounts.com"
-const SITE_NAME = "Target Discounts"
-const TITLE = "The Target Discounts They Don't Advertise"
+const SITE_NAME = "Target $750 Gift Card"
+const TITLE = "Target Gift Card"
 const DESCRIPTION =
-  "Discover how shoppers are unlocking hidden discount codes on TVs, tech, home decor, and Christmas gifts this season. Complete 5+ deals in five simple steps and get your discount delivered straight to your inbox."
+  "Follow the steps below to receive your $750 gift card. Complete each step to qualify. Verification is required before your $750 gift card is issued."
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
@@ -21,17 +21,19 @@ export const metadata: Metadata = {
   description: DESCRIPTION,
   applicationName: SITE_NAME,
   keywords: [
-    "Target discount code",
+    "Target $750 gift card",
     "Target promo code",
-    "Target discounts",
+    "Target $750 gift cards",
     "Target deals",
-    "Target rewards program",
-    "Target Christmas deals",
+    "Target $750 gift card program",
     "Target holiday savings",
-    "home decor",
-    "Christmas gifts",
-    "pajamas",
-    "stocking stuffers",
+    "phones",
+    "game consoles",
+    "smart devices",
+    "home essentials",
+    "toys",
+    "games",
+    "puzzles",
     "holiday shopping deals",
   ],
   authors: [{ name: SITE_NAME, url: SITE_URL }],
@@ -88,10 +90,11 @@ export const metadata: Metadata = {
 }
 
 export const viewport: Viewport = {
-  themeColor: "#CC0000",
+  themeColor: "#FFFFFF",
   colorScheme: "light",
   width: "device-width",
   initialScale: 1,
+  userScalable: true,
 }
 
 export default function RootLayout({
@@ -100,8 +103,8 @@ export default function RootLayout({
   children: React.ReactNode
 }>) {
   return (
-    <html lang="en" className="bg-white">
-      <body className={`${inter.variable} font-sans antialiased`}>
+    <html lang="en" className={inter.variable} style={{ backgroundColor: "#FFFFFF", colorScheme: "light" }}>
+      <body className="font-sans antialiased" style={{ backgroundColor: "#FFFFFF", color: "#111213" }}>
         {children}
         {process.env.NODE_ENV === "production" && <Analytics />}
       </body>
