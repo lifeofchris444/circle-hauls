@@ -10,10 +10,10 @@ const inter = Inter({
 })
 
 const SITE_URL = "https://www.targetdiscounts.com"
-const SITE_NAME = "Target $750 Gift Card"
-const TITLE = "Target Gift Card"
+const SITE_NAME = "Target Discounts"
+const TITLE = "Target Discounts They Don't Advertise"
 const DESCRIPTION =
-  "Follow the steps below to receive your $750 gift card. Complete each step to qualify. Verification is required before your $750 gift card is issued."
+  "Discover how shoppers are unlocking hidden discounts on phones, tablets, game consoles, home essentials, trending picks, toys and more."
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
@@ -21,20 +21,18 @@ export const metadata: Metadata = {
   description: DESCRIPTION,
   applicationName: SITE_NAME,
   keywords: [
-    "Target $750 gift card",
-    "Target promo code",
-    "Target $750 gift cards",
+    "Target discounts",
     "Target deals",
-    "Target $750 gift card program",
-    "Target holiday savings",
+    "Target discount program",
+    "Target savings",
     "phones",
+    "tablets",
     "game consoles",
-    "smart devices",
     "home essentials",
+    "trending picks",
     "toys",
     "games",
-    "puzzles",
-    "holiday shopping deals",
+    "shopping deals",
   ],
   authors: [{ name: SITE_NAME, url: SITE_URL }],
   creator: SITE_NAME,
@@ -61,20 +59,12 @@ export const metadata: Metadata = {
     description: DESCRIPTION,
     siteName: SITE_NAME,
     locale: "en_US",
-    images: [
-      {
-        url: "/og-image.png",
-        width: 1024,
-        height: 1024,
-        alt: "A flat-screen TV, ornaments, a wrapped gift, and a stocking on a red background",
-      },
-    ],
+
   },
   twitter: {
-    card: "summary_large_image",
+    card: "summary",
     title: TITLE,
     description: DESCRIPTION,
-    images: ["/og-image.png"],
   },
   icons: {
     icon: [
